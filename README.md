@@ -2,30 +2,39 @@
 <h3 align="center">🚀 Java Developer | Spring Boot Learner | Future Full Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Java+Developer;Spring+Boot+Learner;Backend+Enthusiast;Always+Learning+New+Things🔥" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Java+Developer;Spring+Boot+Learner;Full+Stack+Developer;Always+Learning+New+Things🔥" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
-- 💻 I’m a passionate Java Developer  
+- 💻 Passionate Java Developer  
 - 🚀 Currently learning **Spring Boot & Full Stack Development**  
-- 📚 Love solving real-world problems using code  
-- 🎯 Goal: Become a professional Software Developer  
+- 📚 Love building real-world applications  
+- 🎯 Goal: Become a Software Engineer  
 
 ---
 
 ## 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,mysql,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,mysql,html,css,javascript,git,github,vscode" />
 </p>
 
 ---
 
 ## 🚀 Projects
-- ✈️ **Travel Management System**  
-  - Java Swing + MySQL  
-  - Booking, Payment, Customer Management  
+
+### ✈️ Travel Management System
+- 🔹 Java Swing + MySQL  
+- 🔹 HTML, CSS, JWT (Authentication)  
+- 🔹 Features: Booking, Payment, Customer Management  
+
+---
+
+### 🎓 University Management System
+- 🔹 Java + MySQL  
+- 🔹 HTML, CSS, JavaScript  
+- 🔹 Features: Student Management, Course Handling, Admin Panel  
 
 ---
 
